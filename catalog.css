@@ -1,0 +1,10 @@
+.catalog-card { border: 1px solid var(--line); border-radius: 4px; background: #faf8f3; padding: 22px; }
+.catalog-card h3 { font: 26px/1.15 var(--serif); letter-spacing: -.04em; margin: 0 0 10px; }
+.catalog-specs { font-size: 13px; line-height: 1.5; color: var(--muted); margin: 5px 0 14px; }
+.catalog-codes { display: flex; flex-wrap: wrap; gap: 7px; }
+.catalog-codes button { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 3px; padding: 8px 10px; font-size: 12px; }
+.catalog-codes button:hover { border-color: var(--red); color: var(--red); }
+.order-picker { border: 1px solid var(--line); padding: 16px; display: grid; gap: 12px; margin: 0; }
+.order-picker legend { font-size: 13px; font-weight: 650; padding: 0 5px; }
+[hidden] { display: none !important; }
+.story-inner > p + p { margin-top: 14px; }

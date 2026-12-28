@@ -139,9 +139,11 @@ document.querySelector('#order-form').addEventListener('submit', event => {
   const data = new FormData(event.currentTarget);
   const name = String(data.get('name')).trim();
   const address = String(data.get('address')).trim();
-  const items = String(data.get('items')).trim();
+  const typed = String(data.get('items') || '').trim();
+  const selected = window.getSelectedOrder ? window.getSelectedOrder() : '';
+  const items = [selected, typed].filter(Boolean).join('\n');
   if (!name || !address || !items) {
-    document.querySelector('#form-note').textContent = 'Please enter a name, address and order details.';
+    document.querySelector('#form-note').textContent = 'Please enter a name, address and select or type an order.';
     return;
   }
   const message = `Hello Sagar Paper Products, I would like to enquire about an order.\n\nName: ${name}\nDelivery address: ${address}\nRequirements: ${items}\nPreferred delivery date: ${data.get('date')}`;

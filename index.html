@@ -7,7 +7,9 @@
   <meta name="description" content="Discover the Sagar Paper Products register collection and send a stationery order enquiry on WhatsApp.">
   <title>Sagar Paper Products — Premium Paper</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="catalog.css">
   <script src="app.js" defer></script>
+  <script src="catalog.js" defer></script>
 </head>
 <body>
   <div class="intro" id="brand-intro">
@@ -66,13 +68,14 @@
       <div><span class="feature-icon" aria-hidden="true">✳</span><span>Simple order enquiries</span></div>
     </div></div>
     <section class="collection section wrap" id="collection" aria-labelledby="collection-title">
-      <div class="section-heading"><div><div class="eyebrow"><span class="red-line"></span> THE COLLECTION</div><h2 id="collection-title">The register <em>series.</em></h2></div><p>Explore the cover designs in our featured collection.</p></div>
+      <div class="section-heading"><div><div class="eyebrow"><span class="red-line"></span> THE COLLECTION</div><h2 id="collection-title">Paper <em>collection.</em></h2></div><p>Browse product codes, page counts and paper specifications.</p></div>
       <div class="cards" id="cards"></div>
     </section>
     <section class="story" id="story" aria-labelledby="story-title"><div class="wrap story-inner">
       <div class="eyebrow"><span class="red-line"></span> OUR STORY</div>
-      <h2 id="story-title">Sagar Stationers <em>introduces.</em></h2>
-      <p>Under the name Sagar Paper Products, our focus is on paper stationery that brings a considered feel to everyday writing. Explore the register series and get in touch for your requirements.</p>
+      <h2 id="story-title">About <em>Sagar Stationers.</em></h2>
+      <p>Established in 1997 in the heart of Aminabad, Lucknow, Sagar Paper Products (also known as Sagar Stationers) is a trusted manufacturer and wholesaler of quality paper products and stationery essentials. From our base at 57, Gwynne Road, we craft and supply a comprehensive range of products, including A4 premium registers, bound and spiral registers, convent notebooks, rough registers, duplicate and triplicate books, cash memos, and office files, designed to serve retailers, schools, and businesses alike.</p>
+      <p>Built on decades of reliability and competitive wholesale pricing, we take pride in delivering consistent quality paired with dependable service. Whether you are stocking a retail counter or fulfilling bulk institutional requirements, Sagar Paper Products is your one-stop partner for everyday paper solutions.</p>
       <a class="story-link" href="#order">Enquire about an order <span aria-hidden="true">↗</span></a>
     </div></section>
     <section class="order section wrap" id="order" aria-labelledby="order-title">
@@ -81,7 +84,14 @@
       <form id="order-form" class="order-form">
         <label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Enter your name"></label>
         <label>Delivery address<textarea name="address" autocomplete="street-address" required maxlength="500" rows="3" placeholder="Enter the full delivery address"></textarea></label>
-        <label>What do you need?<textarea name="items" required maxlength="1000" rows="3" placeholder="Register type, quantity and any other details"></textarea></label>
+        <fieldset class="order-picker"><legend>Select a product</legend>
+          <label>Product category<select id="order-category"><option value="">Choose a category</option></select></label>
+          <label>Code and pages<select id="order-pages"><option value="">Choose pages</option></select></label>
+          <label id="subject-label" hidden>Subject<select id="order-subject"><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Computer</option><option>Science</option></select></label>
+          <label id="ruling-label" hidden>Ruling<select id="order-ruling"><option>Single line</option><option>Double rule</option><option>Ruled on both sides</option><option>Unruled</option></select></label>
+          <label>Quantity<input id="order-quantity" type="number" min="1" value="1"></label>
+        </fieldset>
+        <label>Additional requirements or typed order<textarea name="items" maxlength="1000" rows="3" placeholder="Type any product codes, quantities or other requirements here"></textarea></label>
         <label>Preferred delivery date<input name="date" type="date" required></label>
         <label>Send enquiry to<select name="contact"><option value="919140645134">+91 91406 45134</option><option value="919170274444">+91 91702 74444</option></select></label>
         <button class="button dark-button submit" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
