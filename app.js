@@ -1,4 +1,10 @@
 const registers = [
+  { name: 'A4 Spiral Register', kind: '70 GSM', image: 'spiral registyer.jpeg' },
+  { name: 'Long Register', kind: '64 GSM', image: 'LOng register.jpeg' },
+  { name: 'Padhaaku Semi Rough', kind: '54 GSM', image: 'WhatsApp Image 2026-12-28 at 4.39.18 PM.jpeg' },
+  { name: 'Lab Manual', kind: '80 or 132 pages', image: 'lab manual.jpeg' },
+  { name: 'Graph Copy · Convent Size', kind: 'Graph Notebook', image: 'convent notebook size graph copy.jpeg' },
+  { name: 'Graph Copy · A4', kind: 'Graph Notebook', image: 'graph copy .jpeg' },
   { name: 'The Last Samurai', kind: 'A4 Premium Notebook', image: 'last-samurai.jpeg' },
   { name: 'Iron Man · Blue', kind: 'A4 Premium Notebook', image: 'iron-blue.jpeg' },
   { name: 'Captain America · Blue', kind: 'Exercise Notebook', image: 'captain-blue.jpeg' },
@@ -32,7 +38,7 @@ function bookMarkup(product) {
   return `<div class="book" aria-hidden="true">
     <div class="book-pages"></div>
     <div class="book-cover">
-      <img src="assets/${product.image}" alt="" draggable="false">
+      <img src="assets/${encodeURIComponent(product.image)}" alt="" draggable="false">
     </div>
   </div>`;
 }
