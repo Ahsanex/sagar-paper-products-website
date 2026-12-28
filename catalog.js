@@ -1,12 +1,12 @@
 const catalogue = [
   { name: 'Premium Convent Notebook', size: 'Approx. 24 × 18 cm', gsm: 60, codes: [[60,54],[104,96],[120,120],[172,172],[200,152],[240,200]] },
-  { name: 'Long Register', image: 'LOng register.jpeg', gsm: 64, codes: [[60,52],[144,92],[180,144],[240,192],[320,236]] },
+  { name: 'Long Register', image: 'long-cover.jpg', gsm: 64, codes: [[60,52],[144,92],[180,144],[240,192],[320,236]] },
   { name: 'A4 Premium Register', size: '21.25 × 29.95 cm', gsm: 70, codes: [[160,96],[200,130],[240,184],[280,224],[320,260],[400,340]] },
-  { name: 'A4 Spiral Register', image: 'spiral registyer.jpeg', size: '21.25 × 29.95 cm', gsm: 70, ruling: true, codes: [[200,132],[280,196],[320,244],[400,340]] },
-  { name: 'Padhaaku Semi Rough Register', image: 'WhatsApp Image 2026-12-28 at 4.39.18 PM.jpeg', size: '21 × 29 cm', gsm: 54, codes: [[200,92],[300,148],[400,224],[500,344],[600,430]] },
-  { name: 'Lab Manual', image: 'lab manual.jpeg', subject: true, codes: [[null,80],[null,132]] },
-  { name: 'Graph Copy · Convent Size', image: 'convent notebook size graph copy.jpeg', customPages: true, codes: [] },
-  { name: 'Graph Copy · A4', image: 'graph copy .jpeg', customPages: true, codes: [] }
+  { name: 'A4 Spiral Register', image: 'spiral-cover.jpg', size: '21.25 × 29.95 cm', gsm: 70, ruling: true, codes: [[200,132],[280,196],[320,244],[400,340]] },
+  { name: 'Padhaaku Semi Rough Register', image: 'padhaaku-cover.jpg', size: '21 × 29 cm', gsm: 54, codes: [[200,92],[300,148],[400,224],[500,344],[600,430]] },
+  { name: 'Lab Manual', image: 'lab-cover.jpg', subject: true, codes: [[null,80],[null,132]] },
+  { name: 'Graph Copy · Convent Size', image: 'convent-graph-cover.jpg', customPages: true, codes: [] },
+  { name: 'Graph Copy · A4', image: 'a4-graph-cover.jpg', customPages: true, codes: [] }
 ];
 const category = document.querySelector('#order-category');
 const pages = document.querySelector('#order-pages');

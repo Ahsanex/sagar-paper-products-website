@@ -1,10 +1,10 @@
 const registers = [
-  { name: 'A4 Spiral Register', kind: '70 GSM', image: 'spiral registyer.jpeg' },
-  { name: 'Long Register', kind: '64 GSM', image: 'LOng register.jpeg' },
-  { name: 'Padhaaku Semi Rough', kind: '54 GSM', image: 'WhatsApp Image 2026-12-28 at 4.39.18 PM.jpeg' },
-  { name: 'Lab Manual', kind: '80 or 132 pages', image: 'lab manual.jpeg' },
-  { name: 'Graph Copy · Convent Size', kind: 'Graph Notebook', image: 'convent notebook size graph copy.jpeg' },
-  { name: 'Graph Copy · A4', kind: 'Graph Notebook', image: 'graph copy .jpeg' },
+  { name: 'A4 Spiral Register', kind: '70 GSM', image: 'spiral-cover.jpg' },
+  { name: 'Long Register', kind: '64 GSM', image: 'long-cover.jpg' },
+  { name: 'Padhaaku Semi Rough', kind: '54 GSM', image: 'padhaaku-cover.jpg' },
+  { name: 'Lab Manual', kind: '80 or 132 pages', image: 'lab-cover.jpg' },
+  { name: 'Graph Copy · Convent Size', kind: 'Graph Notebook', image: 'convent-graph-cover.jpg' },
+  { name: 'Graph Copy · A4', kind: 'Graph Notebook', image: 'a4-graph-cover.jpg' },
   { name: 'The Last Samurai', kind: 'A4 Premium Notebook', image: 'last-samurai.jpeg' },
   { name: 'Iron Man · Blue', kind: 'A4 Premium Notebook', image: 'iron-blue.jpeg' },
   { name: 'Captain America · Blue', kind: 'Exercise Notebook', image: 'captain-blue.jpeg' },
@@ -146,7 +146,7 @@ document.querySelector('#order-form').addEventListener('submit', event => {
   const name = String(data.get('name')).trim();
   const address = String(data.get('address')).trim();
   const typed = String(data.get('items') || '').trim();
-  const selected = window.getSelectedOrder ? window.getSelectedOrder() : '';
+  const selected = window.getOrderList ? window.getOrderList() : (window.getSelectedOrder ? window.getSelectedOrder() : '');
   const items = [selected, typed].filter(Boolean).join('\n');
   if (!name || !address || !items) {
     document.querySelector('#form-note').textContent = 'Please enter a name, address and select or type an order.';

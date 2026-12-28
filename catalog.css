@@ -9,3 +9,7 @@
 [hidden] { display: none !important; }
 .story-inner > p + p { margin-top: 14px; }
 .catalog-photo { display: block; width: 100%; height: 210px; object-fit: contain; background: #e9e5dc; border-radius: 3px; margin-bottom: 18px; }
+#order-list { margin: 0; padding-left: 20px; }
+#order-list li { padding: 8px 0; font-size: 14px; line-height: 1.5; }
+#order-list button { margin-left: 8px; border: 0; background: transparent; color: var(--red); text-decoration: underline; }
+#basket-status { font-size: 13px; color: var(--muted); }

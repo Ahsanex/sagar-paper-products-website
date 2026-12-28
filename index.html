@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="catalog.css">
   <script src="app.js" defer></script>
   <script src="catalog.js" defer></script>
+  <script src="cart.js" defer></script>
 </head>
 <body>
   <div class="intro" id="brand-intro">
@@ -23,7 +24,7 @@
           <path class="layer layer-bottom" d="m7 30 16 7 18-8v6l-18 8L7 36v-6Z" fill="currentColor"/>
         </svg>
       </div>
-      <div class="intro-wordmark"><span>Sagar Stationers</span></div>
+      <div class="intro-wordmark"><span>Sagar Paper Products</span></div>
       <div class="intro-rule"></div>
       <small>Premium paper</small>
     </div>
@@ -73,8 +74,8 @@
     </section>
     <section class="story" id="story" aria-labelledby="story-title"><div class="wrap story-inner">
       <div class="eyebrow"><span class="red-line"></span> OUR STORY</div>
-      <h2 id="story-title">About <em>Sagar Stationers.</em></h2>
-      <p>Established in 1997 in the heart of Aminabad, Lucknow, Sagar Paper Products (also known as Sagar Stationers) is a trusted manufacturer and wholesaler of quality paper products and stationery essentials. From our base at 57, Gwynne Road, we craft and supply a comprehensive range of products, including A4 premium registers, bound and spiral registers, convent notebooks, rough registers, duplicate and triplicate books, cash memos, and office files, designed to serve retailers, schools, and businesses alike.</p>
+      <h2 id="story-title">About <em>Sagar Paper Products.</em></h2>
+      <p>Established in 1997 in the heart of Aminabad, Lucknow, Sagar Paper Products is a trusted manufacturer and wholesaler of quality paper products and stationery essentials. From our base at 57, Gwynne Road, we craft and supply a comprehensive range of products, including A4 premium registers, bound and spiral registers, convent notebooks, rough registers, duplicate and triplicate books, cash memos, and office files, designed to serve retailers, schools, and businesses alike.</p>
       <p>Built on decades of reliability and competitive wholesale pricing, we take pride in delivering consistent quality paired with dependable service. Whether you are stocking a retail counter or fulfilling bulk institutional requirements, Sagar Paper Products is your one-stop partner for everyday paper solutions.</p>
       <a class="story-link" href="#order">Enquire about an order <span aria-hidden="true">↗</span></a>
     </div></section>
@@ -91,6 +92,9 @@
           <label id="subject-label" hidden>Subject<select id="order-subject"><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Computer</option><option>Science</option></select></label>
           <label id="ruling-label" hidden>Ruling<select id="order-ruling"><option>Single line</option><option>Double rule</option><option>Ruled on both sides</option><option>Unruled</option></select></label>
           <label>Quantity<input id="order-quantity" type="number" min="1" value="1"></label>
+          <button type="button" id="add-order" class="button dark-button">Add to enquiry +</button>
+          <ul id="order-list" aria-label="Selected products"></ul>
+          <p id="basket-status" role="status"></p>
         </fieldset>
         <label>Additional requirements or typed order<textarea name="items" maxlength="1000" rows="3" placeholder="Type any product codes, quantities or other requirements here"></textarea></label>
         <label>Preferred delivery date<input name="date" type="date" required></label>
